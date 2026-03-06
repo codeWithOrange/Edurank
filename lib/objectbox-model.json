@@ -1,0 +1,118 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:4119170657556374138",
+      "lastPropertyId": "5:5588486003844720159",
+      "name": "Student",
+      "properties": [
+        {
+          "id": "1:8535246146966647179",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3537929842039302401",
+          "name": "registrationId",
+          "type": 9
+        },
+        {
+          "id": "3:6089061855197595334",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "4:8687782493451526886",
+          "name": "points",
+          "type": 6
+        },
+        {
+          "id": "5:5588486003844720159",
+          "name": "subjectId",
+          "indexId": "1:5899278256300173066",
+          "type": 11,
+          "flags": 520,
+          "relationTarget": "Subject"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:2575480968047970481",
+      "lastPropertyId": "3:6160011015258971681",
+      "name": "Subject",
+      "properties": [
+        {
+          "id": "1:963257110921199322",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4940123959882152210",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:6160011015258971681",
+          "name": "sectionId",
+          "indexId": "2:9148937739366919378",
+          "type": 11,
+          "flags": 520,
+          "relationTarget": "Section"
+        }
+      ],
+      "relations": [
+        {
+          "id": "1:8227994456107715234",
+          "name": "students",
+          "targetId": "1:4119170657556374138"
+        }
+      ]
+    },
+    {
+      "id": "3:3493359995847389627",
+      "lastPropertyId": "3:5625228019710117691",
+      "name": "Section",
+      "properties": [
+        {
+          "id": "1:3922194360204359268",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5237359008205068967",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:5625228019710117691",
+          "name": "teacherName",
+          "type": 9
+        }
+      ],
+      "relations": [
+        {
+          "id": "2:2497757284130283009",
+          "name": "subjects",
+          "targetId": "2:2575480968047970481"
+        }
+      ]
+    }
+  ],
+  "lastEntityId": "3:3493359995847389627",
+  "lastIndexId": "2:9148937739366919378",
+  "lastRelationId": "2:2497757284130283009",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
